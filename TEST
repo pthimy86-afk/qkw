@@ -1,0 +1,13 @@
+<!-- 예시 -->
+<body>
+  <div class="text">원하는 글자!</div>
+  <style>
+    body {
+      margin:0; height:100vh;
+      display:flex; justify-content:center; align-items:center;
+      background: url('img (1).webp') no-repeat center center;
+      background-size: cover;
+      color: white; font-size:3rem;
+    }
+  </style>
+</body>
